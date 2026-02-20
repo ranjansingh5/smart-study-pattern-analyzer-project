@@ -1,0 +1,7 @@
+date,subject,study_hours,break_minutes,productivity_score,test_score
+2026-01-01,Math,3,20,8,85
+2026-01-02,Science,2,30,6,70
+2026-01-03,Math,4,15,9,90
+2026-01-04,English,1.5,40,5,60
+2026-01-05,Science,3.5,25,8,88
+2026-01-06,Math,2,35,6,65
